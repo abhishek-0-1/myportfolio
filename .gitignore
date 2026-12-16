@@ -1,0 +1,18 @@
+# Dependencies & build output
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Netlify local state
+.netlify/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Logs & OS files
+npm-debug.log*
+.DS_Store
+Thumbs.db

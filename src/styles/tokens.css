@@ -1,0 +1,52 @@
+:root {
+  /* Archival Broadsheet Palette */
+  --bg-paper: #f3efe6;
+  --bg-paper-elevated: #eae4d7;
+  --bg-paper-deep: #dfd7c6;
+  --bg-obsidian: #151719;
+  --bg-obsidian-panel: #1d2024;
+
+  /* Ink Hierarchy */
+  --ink-primary: #171614;
+  --ink-secondary: #4e4a44;
+  --ink-muted: #706a61;
+  --ink-on-dark: #f1ede4;
+  --ink-on-dark-secondary: #b9b3a8;
+  --ink-on-dark-muted: #847e74;
+
+  /* Disciplined Functional Accents */
+  --accent-vermilion: #b83a28;
+  --accent-vermilion-soft: rgba(184, 58, 40, 0.1);
+  --accent-cobalt: #1e3a5f;
+  --accent-cobalt-soft: rgba(30, 58, 95, 0.08);
+  --accent-amber: #9e6b1e;
+  --accent-sage: #2b5945;
+
+  /* Architectural Hairlines */
+  --rule-hairline: rgba(23, 22, 20, 0.15);
+  --rule-strong: rgba(23, 22, 20, 0.38);
+  --rule-dark: rgba(241, 237, 228, 0.16);
+  --rule-dark-strong: rgba(241, 237, 228, 0.34);
+
+  /* Typography */
+  --font-editorial: 'Newsreader', Georgia, 'Times New Roman', serif;
+  --font-sans: 'IBM Plex Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Fluid Type Scale */
+  --text-display: clamp(2.55rem, 5.2vw, 4.75rem);
+  --text-chapter: clamp(2rem, 3.8vw, 3.25rem);
+  --text-subchapter: clamp(1.35rem, 2.2vw, 1.85rem);
+  --text-lead: clamp(1.0625rem, 1.35vw, 1.25rem);
+  --text-body: 0.985rem;
+  --text-small: 0.84rem;
+  --text-micro: 0.72rem;
+
+  /* Layout Rhythm */
+  --gutter: clamp(1.25rem, 4vw, 3.5rem);
+  --max-width: 1360px;
+  --section-space: clamp(4.5rem, 9vw, 8.5rem);
+
+  /* Motion */
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+}

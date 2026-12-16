@@ -1,0 +1,120 @@
+.plate-frame {
+  margin: 0;
+  transform-style: preserve-3d;
+}
+
+.plate-frame__tilt {
+  will-change: transform;
+  border: 1px solid var(--rule-strong);
+  background-color: var(--bg-paper-elevated);
+  box-shadow:
+    0 12px 28px -18px rgba(23, 22, 20, 0.25),
+    0 2px 6px -2px rgba(23, 22, 20, 0.12);
+  transition: box-shadow 0.35s var(--ease-editorial);
+}
+
+.plate-frame:hover .plate-frame__tilt {
+  box-shadow:
+    0 22px 42px -20px rgba(23, 22, 20, 0.34),
+    0 4px 12px -4px rgba(23, 22, 20, 0.16);
+}
+
+.plate-frame--obsidian .plate-frame__tilt {
+  border-color: var(--rule-dark-strong);
+  background-color: var(--bg-obsidian-panel);
+  box-shadow:
+    0 16px 36px -16px rgba(0, 0, 0, 0.65),
+    0 2px 8px -2px rgba(0, 0, 0, 0.45);
+}
+
+.plate-frame__media {
+  position: relative;
+  overflow: hidden;
+  background-color: var(--bg-paper-deep);
+}
+
+.plate-frame--obsidian .plate-frame__media {
+  background-color: #101214;
+}
+
+.plate-frame__media--16-9 {
+  aspect-ratio: 16 / 9;
+}
+
+.plate-frame__media--16-10 {
+  aspect-ratio: 16 / 10;
+}
+
+.plate-frame__media--21-9 {
+  aspect-ratio: 21 / 9;
+}
+
+.plate-frame__parallax {
+  width: 100%;
+  height: 100%;
+  will-change: transform;
+  transition: transform 0.25s ease-out;
+}
+
+.plate-frame__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.plate-frame__sheen {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  mix-blend-mode: soft-light;
+}
+
+.plate-frame__reticle {
+  position: absolute;
+  inset: 0.65rem;
+  pointer-events: none;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.plate-frame:hover .plate-frame__reticle {
+  opacity: 1;
+}
+
+.plate-frame__caption {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem 1rem;
+  padding: 0.65rem 1rem;
+  border-top: 1px solid var(--rule-hairline);
+  font-size: 0.69rem;
+  letter-spacing: 0.04em;
+  color: var(--ink-secondary);
+}
+
+.plate-frame--obsidian .plate-frame__caption {
+  border-top-color: var(--rule-dark);
+  color: var(--ink-on-dark-secondary);
+}
+
+.plate-frame__code {
+  color: var(--accent-vermilion);
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.plate-frame__text {
+  color: inherit;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .plate-frame__tilt,
+  .plate-frame__parallax {
+    transform: none !important;
+  }
+}

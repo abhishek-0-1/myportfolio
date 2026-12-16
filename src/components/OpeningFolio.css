@@ -1,0 +1,289 @@
+.folio {
+  padding-block: clamp(2.75rem, 5vw, 4.75rem) clamp(4rem, 7vw, 6rem);
+  border-bottom: 1px solid var(--rule-hairline);
+}
+
+.folio__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.32fr) minmax(340px, 0.98fr);
+  gap: clamp(2.5rem, 5vw, 4.75rem);
+  align-items: start;
+}
+
+.folio__nameplate {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  padding-bottom: 1.25rem;
+  margin-bottom: 1.35rem;
+  border-bottom: 1px solid var(--rule-hairline);
+}
+
+.folio__monogram {
+  flex-shrink: 0;
+  box-shadow: 0 4px 12px -6px rgba(23, 22, 20, 0.35);
+}
+
+.folio__identity {
+  display: flex;
+  flex-direction: column;
+  gap: 0.12rem;
+}
+
+.folio__author {
+  font-size: 1.4rem;
+  font-weight: 500;
+  line-height: 1.1;
+  letter-spacing: -0.015em;
+  color: var(--ink-primary);
+}
+
+.folio__title-tag {
+  font-size: 0.72rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--accent-vermilion);
+}
+
+.folio__eyebrow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+}
+
+.folio__eyebrow-rule {
+  width: 28px;
+  height: 1px;
+  background-color: var(--rule-strong);
+  transform-origin: left;
+  animation: ruleExpand 0.8s var(--ease-editorial) 0.2s both;
+}
+
+.folio__headline {
+  font-size: var(--text-display);
+  font-weight: 400;
+  line-height: 0.99;
+  letter-spacing: -0.03em;
+  color: var(--ink-primary);
+  max-width: 15ch;
+  margin-bottom: 1.65rem;
+}
+
+.folio__thesis {
+  font-size: var(--text-lead);
+  line-height: 1.58;
+  color: var(--ink-secondary);
+  max-width: 56ch;
+  margin-bottom: 2rem;
+}
+
+.folio__plate {
+  margin-top: 2rem;
+}
+
+.folio-enter {
+  animation: heroRise 0.75s var(--ease-editorial) both;
+}
+
+.folio-enter--1 {
+  animation-delay: 0.03s;
+}
+
+.folio-enter--2 {
+  animation-delay: 0.09s;
+}
+
+.folio-enter--3 {
+  animation-delay: 0.15s;
+}
+
+.folio-enter--4 {
+  animation-delay: 0.22s;
+}
+
+.folio-enter--5 {
+  animation-delay: 0.28s;
+}
+
+.folio-enter--6 {
+  animation-delay: 0.35s;
+}
+
+.folio__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem 2rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--rule-hairline);
+}
+
+.folio__primary-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: var(--text-body);
+  font-weight: 600;
+  color: var(--ink-primary);
+  padding-bottom: 0.2rem;
+  border-bottom: 2px solid var(--accent-vermilion);
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.folio__primary-link:hover {
+  color: var(--accent-vermilion);
+}
+
+.folio__secondary-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.4rem;
+  font-size: var(--text-small);
+  color: var(--ink-secondary);
+}
+
+.folio__secondary-links a:hover {
+  color: var(--ink-primary);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+/* Right Column: Systems Architecture Index */
+.folio__schematic {
+  background-color: var(--bg-paper-elevated);
+  border: 1px solid var(--rule-strong);
+}
+
+.schematic__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.9rem 1.25rem;
+  border-bottom: 1px solid var(--rule-hairline);
+}
+
+.schematic__count {
+  font-size: var(--text-micro);
+  color: var(--ink-secondary);
+}
+
+.schematic__tabs {
+  display: grid;
+  grid-template-columns: 1fr;
+  border-bottom: 1px solid var(--rule-hairline);
+}
+
+.schematic__tab {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+  text-align: left;
+  padding: 0.85rem 1.25rem;
+  border-bottom: 1px solid var(--rule-hairline);
+  transition: background-color 0.2s ease;
+}
+
+.schematic__tab:last-child {
+  border-bottom: none;
+}
+
+.schematic__tab:hover {
+  background-color: rgba(23, 22, 20, 0.04);
+}
+
+.schematic__tab.is-active {
+  background-color: var(--ink-primary);
+  color: var(--bg-paper);
+}
+
+.schematic__tab-title {
+  font-size: var(--text-small);
+  font-weight: 500;
+}
+
+.schematic__tab-project {
+  font-size: var(--text-micro);
+  opacity: 0.72;
+}
+
+.schematic__diagram {
+  padding: 1.35rem 1.25rem 1.25rem;
+  animation: panelEnter 0.35s var(--ease-editorial) both;
+}
+
+.schematic__stage {
+  padding: 0.85rem 1rem;
+  border: 1px solid var(--rule-hairline);
+  background-color: var(--bg-paper);
+}
+
+.schematic__stage--engine {
+  border-left: 3px solid var(--accent-vermilion);
+}
+
+.schematic__stage-label {
+  display: block;
+  font-size: 0.68rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  margin-bottom: 0.25rem;
+}
+
+.schematic__stage-value {
+  font-size: var(--text-small);
+  color: var(--ink-primary);
+  line-height: 1.45;
+}
+
+.schematic__connector {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-block: 0.15rem;
+  color: var(--ink-muted);
+}
+
+.schematic__line {
+  width: 1px;
+  height: 10px;
+  background-color: var(--rule-strong);
+}
+
+.schematic__arrow {
+  font-size: 0.75rem;
+  line-height: 1;
+}
+
+.schematic__footer {
+  margin-top: 1.15rem;
+  padding-top: 0.9rem;
+  border-top: 1px solid var(--rule-hairline);
+  display: flex;
+  justify-content: flex-end;
+}
+
+.schematic__jump {
+  font-size: var(--text-micro);
+  color: var(--accent-vermilion);
+  letter-spacing: 0.04em;
+}
+
+.schematic__jump:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+@media (max-width: 980px) {
+  .folio__grid {
+    grid-template-columns: 1fr;
+  }
+  .folio__headline {
+    max-width: 18ch;
+  }
+}
